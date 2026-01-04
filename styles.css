@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    color: rgb(226, 229, 233);
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+
+
+body {
+    height: 100vh;
+    background-color: rgb(187, 223, 223);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 375px;
+    height: 225px;
+    background: repeating-linear-gradient(180deg, rgb(16, 16, 16) 3%, rgb(19, 19, 19) 10%);
+    border-radius: 25px;
+}
+
+.logo {
+    width: 48px;
+    margin-right: 10px;
+}
+
+.master {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chip {
+    width: 50px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+}
+
+.left-header {
+    height: 100%;
+    display: flex;
+}
+
+.line-1 {
+    padding-left: 25px;
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+.line-2 {
+    padding-left: 25px;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.line-3 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 25px;
+    font-size: 13px;
+}
+
+.line-4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
